@@ -1,4 +1,4 @@
-主要参考：http://www.sdnlab.com/3679.html，http://www.sdnlab.com/3166.html
+主要参考：http://www.sdnlab.com/3679.html http://www.sdnlab.com/3166.html
 
 
 安装依赖：
